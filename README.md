@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 StockSeer AI — Stock Price Prediction with LSTM
 
 A professional LSTM-based stock price prediction system with an eye-catching interactive dashboard.
@@ -78,3 +79,7 @@ LSTM(64, return_seq=True) → Dropout(0.2) → BatchNorm
 LSTM(32)                  → Dropout(0.2)
 Dense(32, relu) → Dense(1)
 ```
+=======
+# Stock_Price_Prediction
+This project implements a deep learning-based approach for stock price prediction using Long Short-Term Memory (LSTM) networks. It fetches real-time stock data using the yfinance API, processes the data, and predicts the next day's stock price. The results are visualized through an interactive dashboard built with Streamlit and Plotly.
+>>>>>>> e4e854cae6462e74ff2b2478758095c29160307a
